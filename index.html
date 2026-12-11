@@ -2,7 +2,20 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Bundled Page</title>
+  <title>Garden Box</title>
+  <!-- Ícono de la app al instalarla en el celular. Va aquí afuera, con
+       archivos reales: el que trae la página por dentro es temporal y el
+       iPhone no lo puede usar como ícono. Los PNG y el manifest van en la
+       misma carpeta que este index.html. -->
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Garden Box">
+  <meta name="application-name" content="Garden Box">
+  <meta name="theme-color" content="#0f3624">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: #faf9f5; display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
